@@ -1,0 +1,11 @@
+<h1>My Tasks</h1>
+
+<ul>
+  <% @tasks.each do |task| %>
+    <li>
+      <%= task.completed ? "✅" : "⬜️" %>
+      <strong><%= link_to task.title, task_path(task) %></strong>
+      <p><%= task.details %></p>
+    </li>
+  <% end %>
+</ul>
